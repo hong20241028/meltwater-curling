@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MELTWATER: every stone melts a channel the next stone must ride or fight.</title>
+<meta name="description" content="A complete original curling game. Every stone melts a channel in the ice, and the next stone must ride, fight, or refreeze your meltwater. Sweeping refreezes channels; cracks open and swallow slow stones.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<canvas id="game" aria-label="MELTWATER curling game canvas"></canvas>
+<div id="fallback">
+  <h1>MELTWATER</h1>
+  <p>Every stone melts a channel the next stone must ride or fight.</p>
+  <p>Needs a desktop browser with canvas and JavaScript. Aim with the
+  mouse, wheel or W/S for power, A/D for curl, click or Space to throw,
+  wiggle the mouse or hold Space to sweep and refreeze meltwater.</p>
+</div>
+<script src="src/data.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/main.js"></script>
+<script>
+  // Hide the fallback text once the game canvas is running.
+  document.getElementById('fallback').style.display = 'none';
+</script>
+</body>
+</html>
