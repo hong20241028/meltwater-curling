@@ -1505,21 +1505,19 @@
     place('you', 46.5, 1.9, 2.6); place('rival', 42.9, 3.0, 0.3);
     place('you', 37.6, -2.7, 1.3); place('rival', 39.9, 3.5, 2.2);
     place('rival', 48.2, -2.4, 0.9);
-    carvePath([[6, 0.4], [14, -2.2], [22, -4.0], [30, -3.6], [37.6, -2.7], [42, -2.0], [44.3, -1.35]], 'you', 0.22);
-    carvePath([[6, -0.5], [13, 2.4], [21, 4.3], [29, 4.2], [36, 3.8], [42.9, 3.0], [45.7, 0.55]], 'rival', 0.2);
-    carvePath([[7, 1.1], [16, 0.6], [25, -0.7], [33, -1.5], [40, -1.8]], 'you', 0.16);
-    carvePath([[6, -1.2], [15, 0.9], [24, 2.6], [32, 2.2], [39.9, 3.5]], 'rival', 0.15);
-    const s = place('you', 31.2, 1.65, 1.05);
-    s.vx = 13.4; s.vy = -0.62; s.moving = true; s.spin = 1; s.onChannel = 0.85;
-    s.path = { team: 'you', points: [{ x: 24, y: 2.6 }, { x: 27.5, y: 2.15 }, { x: 31.2, y: 1.65 }], alpha: 1 };
+    carvePath([[6, -2.6], [16, -3.4], [26, -2.2], [34, -0.6], [40, -0.9], [44.3, -1.35]], 'you', 0.26);
+    carvePath([[6, 2.8], [16, 3.2], [26, 1.6], [34, -0.6], [40, 1.8], [45.7, 0.55]], 'rival', 0.24);
+    const s = place('you', 34, -0.6, 1.05);
+    s.vx = 13.4; s.vy = -0.2; s.moving = true; s.spin = 1; s.onChannel = 0.9;
+    s.path = { team: 'you', points: [{ x: 26, y: -2.2 }, { x: 30, y: -1.4 }, { x: 34, y: -0.6 }], alpha: 1 };
     G.channelPaths.push(s.path);
     G.throwInfo = { stoneId: s.id, team: 'you', number: 11, collided: false };
-    brushAlong([[32.6, 1.35], [35.4, 0.95], [38.2, 0.55], [40.8, 0.15]], 'you');
+    brushAlong([[30.5, -1.7], [33, -1.1], [35.8, -0.7], [38.5, -0.8]], 'you');
     G.sweeping = true; G.screen = 'slide'; G.power = 0.66; G.curl = 1;
-    banner('Ride the meltwater!');
-    say('Sweeping refreezes your channel — amber vs crimson in the house, hammer with you.', 99);
-    spawnParticles(30.2, 1.85, 30, 'rgba(200,245,255,0.92)', 2.3, 2.5);
-    spawnParticles(35.4, 0.95, 18, 'rgba(255,255,255,0.9)', 1.8, 2.5);
+    banner('Every stone melts a channel!');
+    say('Ride it, fight it, or sweep it shut — the ice remembers every throw.', 99);
+    spawnParticles(33, -0.4, 36, 'rgba(200,245,255,0.92)', 2.3, 2.5);
+    spawnParticles(36.5, -0.7, 20, 'rgba(255,255,255,0.9)', 1.8, 2.5);
   }
   function resetEndKeep() {
     // Staging helper: clear stones/ice without touching match bookkeeping.
